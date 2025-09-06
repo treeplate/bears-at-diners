@@ -16,3 +16,6 @@ start = ["dart", "language-server"]
 
 [nix]
 channel = "stable-21_11"
+
+[agent]
+expertMode = true
